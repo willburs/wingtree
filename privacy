@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WingTree - Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 700px;
+           margin: 40px auto; padding: 0 20px; color: #333; }
+    h1 { color: #1a1a2e; }
+    h2 { color: #4a4a6a; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <h1>🕊️ WingTree — Privacy Policy</h1>
+  <p><strong>Last updated:</strong> June 2026</p>
+  <p>Willburs Software Solutions built WingTree as a free app.
+  This page informs you of our policies regarding the collection,
+  use, and disclosure of personal data.</p>
+
+  <h2>Information We Collect</h2>
+  <ul>
+    <li><strong>Email address</strong> — for account creation and login</li>
+    <li><strong>Photos</strong> — pigeon photos uploaded by the user</li>
+    <li><strong>User content</strong> — pigeon registry data, pedigree
+        records, breeding records, and medical history entered by the user</li>
+  </ul>
+
+  <h2>How We Use Your Information</h2>
+  <p>We use your data exclusively to provide and improve the app's
+  functionality. We do not sell, trade, or transfer your data to
+  third parties for advertising purposes.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>WingTree uses the following third-party services:</p>
+  <ul>
+    <li><strong>Firebase (Google)</strong> — authentication and
+        cloud data storage</li>
+    <li><strong>Google Sign-In</strong> — optional login method</li>
+    <li><strong>Sign in with Apple</strong> — optional login method</li>
+  </ul>
+
+  <h2>Data Retention</h2>
+  <p>Your data is stored as long as your account is active.
+  You can request deletion of your account and all associated
+  data by contacting us.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>WingTree does not knowingly collect data from children
+  under 13 years of age.</p>
+
+  <h2>Contact Us</h2>
+  <p>If you have questions about this Privacy Policy, contact us at:<br>
+  <a href="mailto:support@willburs.com">support@willburs.com</a></p>
+</body>
+</html>
